@@ -1,0 +1,363 @@
+/*Commenting*/
+
+body{
+    margin: 0;
+    padding-top: 85px;
+    padding-left: 90px;
+    padding-right: 20px;
+    background-color: rgb(247, 247, 247);
+}
+
+.header{
+    display: flex;
+    height: 60px;
+    justify-content: space-between;
+    flex-direction: row;
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: white;
+    border-bottom-width: 1px;
+    border-bottom-style: solid;
+    border-bottom-color: rgb(215, 215, 215);
+    z-index: 100;
+}
+
+.sidebar{
+    background-color: white;
+    position: fixed;
+    top: 60px;
+    left: 0;
+    bottom: 0;
+    width: 75px;
+    z-index: 200;
+}
+
+.sidebarblock{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 70px;
+}
+
+.sidebarblock:hover{
+    background-color: rgb(238, 238, 238);
+    width: 75px;
+    height: 70px;
+    cursor: pointer;
+}
+
+.sidebar img{
+    height: 24px;
+    width: 24px;
+}
+
+.sidetitle{
+    font-family: Arial;
+    font-size: 10px;
+    margin-top: 5px;
+}
+
+.leftsection{
+    display: flex;
+    align-items: center;
+}
+
+.hamMenu{
+    height: 24px;
+    margin-left: 20px;
+    margin-right: 20px;
+    padding: 5px;
+    transition: background-color 0.3s, border-radius 0.3s, padding 0.3s;
+}
+
+.hamMenu:hover{
+    cursor: pointer;
+    background-color: rgb(210, 210, 210);
+    border-radius: 50%;
+    padding: 5px;
+    transition: background-color 0.3s;
+}
+
+.hamMenu:active{
+    background-color: rgb(145, 144, 144);
+    border-radius: 50%;
+    padding: 5px;
+}
+
+.tubelogo{
+    height: 21px;
+}
+
+.tubelogo:hover{
+    cursor: pointer;
+}
+
+.middlesection{
+    display: flex;
+    align-items: center;
+    flex: 1;
+    max-width: 500px;
+}
+
+.search-bar{
+    font-size: 14px;
+    border-width: 1px;
+    border-radius: 2px;
+    border-style: solid;
+    border-color: rgba(197, 190, 190, 0.956);
+    box-shadow: inset 0px 1px 1px rgba(97, 97, 97, 0.1);
+    height: 34px;
+    padding-left: 15px;
+    flex: 1;
+    width: 0;
+}
+
+.search-bar::placeholder{
+    font-family: Roboto, Arial;
+    font-size: 16px;
+    color: rgb(142, 140, 140);
+    border-width: 1px;
+    border-radius: 2px;
+    border-style: solid;
+}
+
+.searchicon{
+    height: 24px;
+    width: 25px;
+}
+
+.searchbutton{
+    height: 38px;
+    width: 55px;
+    background-color: rgb(244, 244, 244);
+    margin-left: -1px;
+    border-width: 1px;
+    border-radius: 2px;
+    border-style: solid;
+    border-color: rgba(197, 190, 190, 0.956);
+    box-shadow: inset 0px 1px 1px rgba(97, 97, 97, 0.1);
+    position: relative;
+}
+
+.searchbutton .tooltip,
+.notificationdetails .tooltip{
+    background-color: rgb(117, 117, 117);
+    color: white;
+    font-family: Roboto, Arial;
+    font-size: 11px;
+    position: absolute;
+    padding: 4px;
+    border-radius: 2px;
+    top: 48px;
+    right: -10px;
+    opacity: 0;
+    transition: opacity 0.4s;
+}
+
+.micbutton .tooltip,
+.righticon .tooltip,
+.account .tooltip{
+    background-color: rgb(117, 117, 117);
+    color: white;
+    font-family: Roboto, Arial;
+    font-size: 11px;
+    position: absolute;
+    padding: 4px;
+    border-radius: 2px;
+    top: 60px;
+    opacity: 0;
+    transition: opacity 0.4s;
+}
+
+.searchbutton:hover,
+.micbutton:hover,
+.righticon:hover,
+.notificationdetails:hover,
+.account:hover{
+    cursor: pointer;
+}
+
+.searchbutton:hover .tooltip,
+.micbutton:hover .tooltip,
+.righticon:hover .tooltip,
+.notificationdetails:hover .tooltip,
+.account:hover .tooltip{
+    opacity: 1;
+    pointer-events: none;
+}
+
+.micbutton{
+    height: 38px;
+    width: 36px;
+    margin-left: 20px;
+    border-radius: 22px;
+    background-color: rgb(244, 242, 242);
+    border: none;
+}
+
+.rightsection{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-shrink: 0;
+}
+
+.createicon{
+    height: 24px;
+    width: 24px;
+    margin-right: 20px;
+}
+
+.appsicon{
+    height: 24px;
+    width: 24px;
+    margin-right: 20px;
+}
+
+.notificationicon{
+    height: 24px;
+    width: 24px;
+    margin-right: 20px;
+}
+
+.notificationdetails{
+    position: relative;
+}
+
+.notificationnum{
+    position: absolute;
+    background-color: rgb(213, 1, 1);
+    color: white;
+    font-family: Roboto, Arial;
+    font-size: 10px;
+    border-radius: 13px;
+    text-align: center;
+    right: 18px;
+    width: 14px;
+    height: 14px;
+    top: -3px;
+    padding-top: 1px;
+
+}
+
+.account{
+    height: 30px;
+    width: 30px;
+    margin-right: 20px;
+    border-radius: 50%;
+    background-color: rgb(3, 78, 34);
+    color: white;
+    border: none;
+    font-size: 16px;
+    margin-bottom: 3px;
+}
+
+p{
+    font-family: Roboto;
+    font-size: 14px;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.thumbnails{
+    width: 100%;
+    margin-bottom: 8px;
+    border-radius: 10px;
+/*     height: 300px;
+    object-fit: cover;
+    object-position: center;
+    border-width: 5px;
+    border-style: solid;
+    border-color: red; */
+}
+
+.thumbnaildetails{
+    position: relative;
+}
+
+.thumbnailtime{
+    position: absolute;
+    background-color: black;
+    color: white;
+    font-size: 14px;
+    font-family: Roboto, Arial;
+    font-weight: 500;
+    bottom: 15px;
+    right: 7px;
+    border-radius: 3px;
+    padding-left: 3px;
+    padding-right: 3px;
+    padding-top: 3px;
+    padding-bottom: 3px;
+}
+
+.videos-grid{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    row-gap: 50px;
+    column-gap: 22px;
+}
+
+@media (max-width: 740px){
+    .videos-grid{
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.videotitle{
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 20px;
+    width: 100%;
+    margin-bottom: 2px;
+}
+
+.video-sub,
+.creator{
+    opacity: 0.6;
+}
+
+.video-sub{
+    width: 100%;
+}
+
+.creator{
+    margin-bottom: 2px;
+    display: inline-block;
+}
+
+.verified-badge{
+    display: inline-block;
+    width: 16.8px;
+    vertical-align: text-bottom;
+}
+
+#first-video{
+    width: 100%;
+}
+
+.lowerlayer{
+    display: inline-block;
+    width: 100%;
+}
+
+.videodetails{
+    display: inline-block;
+    width: 85%;
+    vertical-align: top;
+}
+
+.firstprofilepic{
+    width: 35px;
+    display: inline-block;
+    vertical-align: top;
+    border-radius: 50%;
+    margin-right: 12px;
+}
+
+#second-video{
+    width: 100%;
+}

@@ -1,0 +1,9 @@
+#p1{ /*This is for ids*/
+    background-color: aqua;
+}
+#p2{
+    background-color: antiquewhite;
+}
+.withoutstyle{ /*This is for classes*/
+    color:blueviolet
+}

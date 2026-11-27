@@ -1,0 +1,17 @@
+.item0{
+    display: grid;
+    grid-template-columns: 1fr 100px;
+    height: 100px;
+}
+
+.item1{
+    background-color: antiquewhite;
+}
+
+.item2{
+    background-color: aqua;
+}
+
+.item3{
+    background-color: brown;
+}
